@@ -1,0 +1,44 @@
+body{
+    margin:0;
+    font-family:Verdana;
+}
+
+header{
+    background:#1e3932;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+}
+
+nav a{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+}
+
+.banner{
+    background:#d4e9e2;
+    text-align:center;
+    padding:80px;
+}
+
+.menu{
+    display:flex;
+    justify-content:space-evenly;
+    padding:40px;
+}
+
+article{
+    background:#f1f1f1;
+    padding:20px;
+    border-radius:12px;
+    width:25%;
+}
+
+footer{
+    background:#1e3932;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
